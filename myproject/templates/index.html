@@ -11,6 +11,11 @@
     <title>Marvel Superheroes</title>
 </head><body>
     <header>
+        <nav class="mb-3">
+            <a href="{{ url_for('home') }}" class="btn btn-outline-primary btn-sm">Home</a>
+            <a href="{{ url_for('auth.login') }}" class="btn btn-primary btn-sm">Login</a>
+            <a href="{{ url_for('auth.logout') }}" class="btn btn-secondary btn-sm">Logout</a>
+        </nav>
         <h1>Marvel Superheroes</h1>
         <p>A brief guide to five iconic heroes from the Marvel Universe.</p>
     </header>
